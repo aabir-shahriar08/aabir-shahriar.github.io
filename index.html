@@ -1,126 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shahriar Abir - Computer Science and Engineering student portfolio">
-  <title>Shahriar Abir | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shahriar Abir, Computer Science and Engineering student at the University of Barishal">
+<title>Shahriar Abir | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="navbar">
-    <a class="logo" href="#home">&lt;/&gt; <span>Shahriar <b>Abir</b></span></a>
-    <button class="menu-btn" aria-label="Open menu">☰</button>
-    <nav>
-      <a class="active" href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="theme-btn" aria-label="Toggle theme">☾</button>
-  </header>
+<header>
+  <a class="brand" href="#top">Shahriar Abir</a>
+  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div>
+      <p class="kicker">CSE student · University of Barishal</p>
+      <h1>I learn by building things.</h1>
+      <p class="intro">I'm Shahriar Abir, interested in programming, problem solving and cyber security.</p>
+      <div class="actions"><a class="btn solid" href="#work">See my work</a><a class="btn" href="#contact">Say hello</a></div>
+    </div>
+    <img src="profile.jpg" alt="Portrait of Shahriar Abir">
+  </section>
 
-  <main>
-    <section id="home" class="hero section">
-      <div class="hero-text">
-        <span class="badge">● &nbsp;Computer Science & Engineering Department Student</span>
-        <h1>Hi, I'm<br><span>Shahriar Abir</span></h1>
-        <h2>Computer Science &amp; Engineering Student</h2>
-        <p>I am passionate about programming and problem solving & Cyber Security. Currently, I am learning and improving my skills in C programming and exploring the world of technology.</p>
-        <div class="buttons">
-          <a class="btn primary" href="#about">👤 &nbsp; About Me</a>
-          <a class="btn secondary" href="#" onclick="alert('Add your CV file as cv.pdf in this folder, then this button will work.'); return false;">⇩ &nbsp; Download CV</a>
-        </div>
-        <div class="socials">
-          <a href="#" aria-label="GitHub">GH</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="mailto:aabirshahriar08@gmail.com" aria-label="Email">✉</a>
-        </div>
-      </div>
-      <div class="hero-photo">
-        <div class="glow"></div>
-        <img src="profile.jpg" alt="Portrait of Sahriar Abir">
-      </div>
-    </section>
+  <section id="work">
+    <h2>Selected work</h2>
+    <article class="project">
+      <span class="num">01</span>
+      <div><h3>AI BizPilot</h3>
+        <p>A web app for small businesses: owner dashboard with products, orders and reports, an AI assistant, and a customer storefront with cart, cash on delivery checkout and order tracking.</p>
+        <p class="stack">Python · Flask · SQLite · Gemini API</p></div>
+    </article>
+    <article class="project">
+      <span class="num">02</span>
+      <div><h3>RunTrack <em>Alpha</em></h3>
+        <p>An Android running tracker in development, designed for GPS tracking, route replay, goals, reminders and local music playback.</p>
+        <p class="stack">Kotlin · Jetpack Compose · SQLite</p></div>
+    </article>
+  </section>
 
-    <section id="about" class="section">
-      <div class="section-grid">
-        <div>
-          <h2 class="section-title">👤 About Me</h2>
-          <p class="lead">I am Shahriar Abir, a passionate and dedicated Computer Science and Engineering student at the University of Barishal. I love solving problems, building projects, and learning new technologies. My goal is to use technology to create innovative solutions that make a difference.</p>
-        </div>
-        <div class="info-card">
-          <div><span>Name</span><strong>Shahriar Abir</strong></div>
-          <div><span>University</span><strong>University of Barishal</strong></div>
-          <div><span>Department</span><strong>Computer Science and Engineering</strong></div>
-          <div><span>Location</span><strong>Barishal, Bangladesh</strong></div>
-        </div>
-      </div>
-    </section>
+  <section id="about">
+    <h2>About</h2>
+    <div class="cols">
+      <div><h4>Education</h4><p>B.Sc. in Computer Science and Engineering<br>University of Barishal<br>2024 – Present</p></div>
+      <div><h4>Languages</h4><p>C<br>Python</p></div>
+      <div><h4>Now learning</h4><p>Data structures and algorithms<br>Cyber security fundamentals</p></div>
+    </div>
+  </section>
 
-    <section class="two-col section">
-      <div id="education" class="card">
-        <h2 class="section-title">🎓 Education</h2>
-        <div class="timeline">
-          <div class="dot"></div>
-          <h3>University of Barishal</h3>
-          <p class="accent">Bachelor of Science in CSE</p>
-          <p>2024 – Present</p>
-          <p>Pursuing my degree with a strong focus on programming, algorithms, data structures, and software development.</p>
-        </div>
-      </div>
-
-      <div id="skills" class="card">
-        <h2 class="section-title">&lt;/&gt; Skills</h2>
-        <div class="skill">
-          <div class="skill-top"><span>C Programming</span><b>65%</b></div>
-          <div class="bar"><span style="width:85%"></span></div>
-        </div>
-        <div class="skill-tags">
-          <span>🧩 Problem Solving</span>
-          <span>🧠 Logical Thinking</span>
-          <span>📖 Continuous Learning</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-heading">
-        <h2 class="section-title">🚀 Projects</h2>
-        <span class="outline-btn">View All Projects →</span>
-      </div>
-      <div class="projects">
-        <article class="project"><div class="project-icon">‹/›</div><h3>C Program Collection</h3><p>A collection of useful C programs for beginners to practice and understand fundamentals.</p><span class="tag">C</span></article>
-        <article class="project"><div class="project-icon">▣</div><h3>Calculator in C</h3><p>A simple calculator program built in C to perform basic arithmetic operations.</p><span class="tag">C</span></article>
-        <article class="project"><div class="project-icon">☑</div><h3>To-Do List in C</h3><p>A menu-driven To-Do List application in C to add, view and manage tasks.</p><span class="tag">C</span></article>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="contact-card">
-        <div class="contact-info">
-          <h2 class="section-title">✈ Contact Me</h2>
-          <p>Feel free to reach out to me!</p>
-          <p>✉ &nbsp; aabirshahriar08@gmail.com</p>
-          <p>☎ &nbsp; +8801812264224</p>
-          <p>📍 &nbsp; Barishal, Bangladesh</p>
-        </div>
-        <form onsubmit="sendMessage(event)">
-          <div class="form-row">
-            <input required placeholder="Your Name">
-            <input required type="email" placeholder="Your Email">
-          </div>
-          <textarea required placeholder="Your Message"></textarea>
-          <button class="btn primary" type="submit">➤ &nbsp; Send Message</button>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer>© <span id="year"></span> <b>Sahriar Abir</b>. All Rights Reserved. <span>Made with ❤️ and C</span></footer>
-  <button class="top" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
-  <script src="script.js"></script>
+  <section id="contact">
+    <h2>Let's talk.</h2>
+    <p><a class="mail" href="mailto:aabirshahriar08@gmail.com">aabirshahriar08@gmail.com</a></p>
+    <p class="links"><a href="https://github.com/aabir-shahriar08" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/shahriar-abir-127024405" target="_blank" rel="noopener">LinkedIn</a></p>
+  </section>
+</main>
+<footer>© <span id="year"></span> Shahriar Abir · Barishal, Bangladesh</footer>
+<script src="script.js"></script>
 </body>
 </html>
