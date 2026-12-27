@@ -52,3 +52,10 @@ nav{flex-wrap:wrap}
 .hero img:hover{transform:scale(1.02)}
 .project:hover h3{color:var(--accent);transform:translateX(8px)}
 nav a:hover,.links a:hover,.mail:hover{color:var(--accent)}
+
+.theme{background:none;border:0;color:inherit;font-size:20px;cursor:pointer}
+body{transition:background-color .3s,color .3s}
+body.dark{--bg:#121714;--ink:#eee9dd;--muted:#a9b1aa;--accent:#e8805f;--line:#2e3831}
+body.dark .card,body.dark .steps li{background:#1a211d}
+.typing{margin-top:18px;font-weight:700;color:var(--accent);min-height:1.7em}
+.typing span{border-right:2px solid currentColor;padding-right:3px}
