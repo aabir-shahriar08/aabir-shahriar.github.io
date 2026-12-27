@@ -37,3 +37,18 @@ footer{padding-top:24px;padding-bottom:32px;text-align:center;color:var(--muted)
 .steps h4{font:600 24px Fraunces,serif;color:var(--accent)}
 nav{flex-wrap:wrap}
 @media(max-width:760px){.cards,.steps{grid-template-columns:1fr}nav{gap:14px;font-size:14px}}
+
+/* Animations (skipped for visitors who prefer reduced motion) */
+@media (prefers-reduced-motion:no-preference){
+.hero>div{animation:rise .8s ease both}.hero img{animation:rise .8s .2s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.reveal{opacity:0;translate:0 24px}
+.reveal.show{opacity:1;translate:0 0}
+.reveal,.card,.steps li,.chips span,.btn,.hero img,.project,.project h3,nav a{transition:opacity .6s ease,translate .6s ease,transform .25s ease,box-shadow .25s ease,background-color .25s ease,color .25s ease}
+}
+.card:hover,.steps li:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(29,36,31,.12)}
+.chips span:hover{background:var(--accent);color:#fff}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(29,36,31,.18)}
+.hero img:hover{transform:scale(1.02)}
+.project:hover h3{color:var(--accent);transform:translateX(8px)}
+nav a:hover,.links a:hover,.mail:hover{color:var(--accent)}
