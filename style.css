@@ -67,3 +67,6 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .copy{margin-top:18px;background:none;color:inherit;font:700 14px Manrope,system-ui,sans-serif;cursor:pointer}
 .to-top{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:20px;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .to-top.show{opacity:1;visibility:visible}
+
+.menu{display:none;background:none;border:0;color:inherit;font-size:26px;cursor:pointer}
+@media(max-width:760px){.menu{display:block}header nav{display:none;width:100%;flex-direction:column;gap:12px;font-size:16px;align-items:flex-start}header nav.open{display:flex}}

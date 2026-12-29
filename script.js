@@ -65,3 +65,14 @@ copyButton.addEventListener('click', async () => {
   }
   setTimeout(() => { copyButton.textContent = 'Copy email'; }, 2000);
 });
+
+// Mobile menu
+const menuButton = document.querySelector('.menu');
+const menu = document.querySelector('header nav');
+function setMenu(open) {
+  menu.classList.toggle('open', open);
+  menuButton.setAttribute('aria-expanded', open);
+  menuButton.textContent = open ? '✕' : '☰';
+}
+menuButton.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
