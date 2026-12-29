@@ -41,3 +41,27 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     setTimeout(type, wait);
   })();
 }
+
+// Scroll progress bar and back-to-top button
+const progress = document.querySelector('.progress');
+const toTop = document.querySelector('.to-top');
+function onScroll() {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  progress.style.transform = `scaleX(${max > 0 ? Math.min(scrollY / max, 1) : 0})`;
+  toTop.classList.toggle('show', scrollY > 400);
+}
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+
+// Copy email
+const copyButton = document.querySelector('.copy');
+copyButton.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText('aabirshahriar08@gmail.com');
+    copyButton.textContent = 'Copied ✓';
+  } catch (e) {
+    copyButton.textContent = 'Could not copy';
+  }
+  setTimeout(() => { copyButton.textContent = 'Copy email'; }, 2000);
+});
